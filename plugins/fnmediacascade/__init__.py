@@ -65,7 +65,7 @@ class FnMediaCascade(_PluginBase):
     plugin_desc = "监听 links 目录文件删除事件，联动删除 downloads 源文件（适配飞牛影视）"
     plugin_icon = "Ombi_A.png"
     plugin_version = "2.0.0"
-    plugin_author = "wangch"
+    plugin_author = "NexMilo"
     author_url = ""
     plugin_config_prefix = "fnmediacascade_"
     plugin_order = 12

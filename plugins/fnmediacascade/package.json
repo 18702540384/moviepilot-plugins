@@ -3,7 +3,7 @@
   "name": "飞牛影视联动删除",
   "description": "监听 links 目录文件删除事件，联动删除 downloads 源文件（适配飞牛影视）",
   "version": "2.0.0",
-  "author": "wangch",
+  "author": "NexMilo",
   "icon": "Ombi_A.png",
   "level": 1
 }
