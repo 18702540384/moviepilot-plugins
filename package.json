@@ -1,0 +1,17 @@
+{
+  "FnMediaCascade": {
+    "name": "飞牛影视联动删除",
+    "description": "监听 links 目录文件删除事件，联动删除 downloads 源文件（适配飞牛影视）",
+    "labels": "媒体库,文件整理",
+    "version": "2.0.0",
+    "icon": "Ombi_A.png",
+    "author": "NexMilo",
+    "level": 1,
+    "v2": true,
+    "v3": true,
+    "history": {
+      "v2.0.0": "重构为 watchdog 文件系统监控方案；新增延迟执行防误删、刮削文件清理、下载器联动删种和删除历史页面。",
+      "v1.0.0": "初始版本：数据库轮询方案。"
+    }
+  }
+}

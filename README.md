@@ -22,13 +22,25 @@
 
 ## 安装
 
-将本仓库地址添加到 MoviePilot 的**自定义插件仓库**配置中：
+将本仓库地址添加到 MoviePilot 的**自定义插件仓库**配置中（设定 → 插件 → 自定义插件仓库，多个地址用逗号分隔）：
 
 ```
-https://github.com/gk34577/moviepilot-plugins
+https://github.com/18702540384/moviepilot-plugins
 ```
 
-然后在 MoviePilot 插件市场中搜索「飞牛影视联动删除」安装即可。
+保存后刷新插件市场，搜索「飞牛影视联动删除」安装即可。
+
+> 本仓库为 `gk34577/moviepilot-plugins` 的镜像分支，修正了原仓库根目录 `package.json`
+> 的索引格式（原文件是平铺的插件元数据，不是 MoviePilot 要求的「插件ID → 元数据对象」
+> 嵌套结构，会导致市场解析出 0 个插件），并补充了 `icons/` 目录。
+> 插件源码本身未作任何改动。
+
+### 前置条件
+
+- MoviePilot 主程序需为 **V3**（V3 镜像已内置 `watchdog~=6.0.0`）；V2 需自行确保环境中有 `watchdog`
+- 需要把 `links`（媒体库硬链接目录）和 `downloads`（下载源目录）都映射进 MoviePilot 容器，
+  否则插件无法监听到删除事件
+
 
 ## 配置说明
 
