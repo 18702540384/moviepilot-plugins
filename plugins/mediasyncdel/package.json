@@ -1,0 +1,9 @@
+{
+  "id": "MediaSyncDel",
+  "name": "媒体文件同步删除",
+  "description": "同步删除历史记录、源文件和下载任务（含 rmtree 崩溃修复）",
+  "version": "2.0.3",
+  "author": "thsrite",
+  "icon": "mediasyncdel.png",
+  "level": 1
+}
